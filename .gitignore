@@ -7,3 +7,6 @@ project/knowledge/coursera/
 .vercel/
 __pycache__/
 .DS_Store
+
+# Practice runs of the project version (the submitted ones are copied to transcripts/)
+project/interviews/
