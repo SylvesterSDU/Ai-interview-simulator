@@ -1,0 +1,9 @@
+# Third-party content: rebuilt locally with project/scripts/fetch_transcripts.py (copyright of the creators)
+project/knowledge/transcripts/
+project/knowledge/coursera/
+# Secrets and local files
+.env
+.env.*
+.vercel/
+__pycache__/
+.DS_Store
